@@ -1,0 +1,5 @@
+-IEX-only data on a paper-only account
+-No dividend simulation
+-No latency slippage or queue position modelling
+-Random partial fills about 10% of the time
+-Paper fills are matched against current market prices, not real exchange routing
