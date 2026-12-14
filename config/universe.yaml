@@ -1,0 +1,12 @@
+benchmark: SPY
+tickers:
+  - AAPL
+  - MSFT
+  - NVDA
+  - AMZN
+  - GOOGL
+  - TSLA
+  - JPM
+  - XOM
+  - KO
+  - JNJ
