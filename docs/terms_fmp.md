@@ -15,3 +15,8 @@ Account type: Basic (free), personal licence
 Unclear items:
 - Exact ToS wording on storage and retention
 - Which of my tickers are available on the free plan (test on Day 5)
+Test results (date: 16 December 2026):
+- Auth: apikey header worked. The key never appeared in a URL.
+- Coverage: all 11 symbols (10 tickers plus SPY) returned 10 rows for 2024-06-03 to 2024-06-14 on the free plan.
+Coverage was tested for one 10-day window only. Longer history and other tickers are untested.
+- Endpoint prices appear split-adjusted (see source_comparison.md).

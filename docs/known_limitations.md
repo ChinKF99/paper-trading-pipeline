@@ -3,3 +3,7 @@
 -No latency slippage or queue position modelling
 -Random partial fills about 10% of the time
 -Paper fills are matched against current market prices, not real exchange routing
+-FMP's close from the full endpoint appears split-adjusted, so it cannot validate raw prices.
+-Source coverage was tested for one 10-day window (June 2024), not the full history.
+-Alpaca IEX and SIP feeds give slightly different closes, and very different volumes. The pipeline must label the feed.
+-Universe contains only current large caps (survivorship bias).
