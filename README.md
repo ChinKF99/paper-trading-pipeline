@@ -1,0 +1,1 @@
+"Paused. Explored a trading pipeline through source testing. Moved to a game-data pipeline because of data-licensing limits on publishing and overlap with my valuation project."
